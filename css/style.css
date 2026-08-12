@@ -789,3 +789,357 @@ form.is-success .form-note {
     padding: 2.5rem 1.25rem;
   }
 }
+
+/* ---- Page / component extensions ---- */
+:root {
+  --space-4: 2rem;
+  --paper: #faf6ef;
+}
+
+.breadcrumb {
+  margin: 0 0 1rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.9rem;
+}
+
+.breadcrumb a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.page-hero .tag-list {
+  margin-bottom: 1rem;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(184, 137, 58, 0.14);
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.section-dim .tag {
+  background: rgba(212, 168, 75, 0.18);
+  color: var(--gold-light);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid rgba(20, 17, 15, 0.08);
+  border-radius: 16px;
+  padding: 1.4rem;
+  box-shadow: 0 12px 30px rgba(20, 17, 15, 0.05);
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 0.85rem;
+}
+
+.product-card .price {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--ink);
+  margin: 0.35rem 0 0.65rem;
+}
+
+.program-block {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.post-body {
+  max-width: 720px;
+}
+
+.post-body h2 {
+  margin-top: 2rem;
+}
+
+.pull-quote {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.section-dim .pull-quote {
+  color: #fff;
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+}
+
+.check-list li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  margin-bottom: 0.7rem;
+}
+
+.check-list .mark {
+  color: var(--gold);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.section-dim .check-list .mark {
+  color: var(--gold-light);
+}
+
+.price-tag {
+  display: inline-block;
+  margin: 1rem 0 1.5rem;
+  padding: 0.85rem 1.4rem;
+  border-radius: 999px;
+  background: rgba(184, 137, 58, 0.12);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.price-tag span {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.form-note-box {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.15rem;
+  border-radius: 12px;
+  background: rgba(184, 137, 58, 0.1);
+  border: 1px solid rgba(184, 137, 58, 0.22);
+  font-size: 0.95rem;
+}
+
+.form-panel {
+  background: #fff;
+  border: 1px solid rgba(20, 17, 15, 0.08);
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow: 0 12px 30px rgba(20, 17, 15, 0.04);
+}
+
+.form-section {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(20, 17, 15, 0.08);
+}
+
+.form-section:last-of-type {
+  border-bottom: 0;
+}
+
+.form-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.form-section .icon {
+  width: 1.8rem;
+  height: 1.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(184, 137, 58, 0.14);
+  color: var(--gold);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-field {
+  margin-bottom: 1rem;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  border: 1px solid rgba(20, 17, 15, 0.14);
+  border-radius: 10px;
+  padding: 0.8rem 0.95rem;
+  font: inherit;
+  background: #fff;
+}
+
+.form-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: 2px solid rgba(184, 137, 58, 0.35);
+  border-color: var(--gold);
+}
+
+.radio-row {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.radio-row label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+.card .num {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--gold);
+  margin-bottom: 0.45rem;
+}
+
+.section-dim .card {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.section-dim .card p {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 960px) {
+  .grid-2,
+  .grid-3,
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .card[style*="grid-template-columns:280px"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.post-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid rgba(20, 17, 15, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(20, 17, 15, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: inherit;
+}
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(20, 17, 15, 0.1);
+}
+.post-card img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+.post-card-body {
+  padding: 1.15rem 1.2rem 1.35rem;
+}
+.post-card-body h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.45rem;
+}
+.post-card-body p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.post-meta {
+  margin: 0 0 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.price {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin: 0.75rem 0;
+}
+.post-body ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1.25rem;
+}
+.post-body li {
+  margin-bottom: 0.45rem;
+}
+.section-dim .post-card {
+  background: rgba(255,255,255,0.06);
+  border-color: rgba(255,255,255,0.1);
+  color: #fff;
+}
+.section-dim .post-card-body p,
+.section-dim .post-card-body h3 {
+  color: #fff;
+}
+.section-dim .post-meta {
+  color: var(--gold-light);
+}
