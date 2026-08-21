@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.dominion-mandate.com/">
 <meta property="og:image" content="images/hero-crowd.jpg">
-<link rel="icon" href="images/favicon.svg">
+<link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -38,7 +38,7 @@
 <header class="site-header">
 <div class="header-inner">
 <a class="brand" href="index.html">
-<img src="images/logo.svg" alt="Dominion Mandate logo" width="140" height="51">
+<img src="images/logo.png" alt="Dominion Mandate logo" width="140" height="51">
 </a>
 <nav class="main-nav" aria-label="Primary">
 <ul class="nav-list">
@@ -136,7 +136,7 @@
 <section>
 <div class="container split">
 <div>
-<img src="images/teaching.jpg" alt="Dominion Mandate teaching session with the community" width="1800" height="1198" loading="lazy" style="border-radius:6px;box-shadow:var(--shadow-soft)">
+<img src="images/tribe-entrepreneur.jpg" alt="Kingdom entrepreneurs presenting their products" width="1200" height="960" loading="lazy" style="border-radius:6px;box-shadow:var(--shadow-soft)">
 </div>
 <div>
 <p class="eyebrow">How We Work</p>
@@ -192,7 +192,7 @@
 <p>We were given a mandate in Genesis to have dominion. For many of us, our businesses fall well short of what God has given us the capacity, ability and permission to do.</p>
 <p>The core of the book is the <strong>6 DM Circles</strong> &mdash; a practical model any founder, from start-up to established business, can apply.</p>
 <div class="hero-actions">
-<a href="book.html" class="btn btn-primary">Order Now &mdash; &pound;16.95</a>
+<a href="https://buy.stripe.com/eVq00k0tG1gT8gY8lS5gc01" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Order Now &mdash; &pound;16.95</a>
 <a href="book.html" class="btn btn-outline">Learn About the 6 DM Circles</a>
 </div>
 </div>
@@ -253,15 +253,8 @@
 <p class="muted mb-0">One short email a week &mdash; a biblical business principle, a practical action, no fluff.</p>
 </div>
 <div>
-<form data-demo-form>
-<div class="form-row">
-<label class="sr-only" for="newsletter-email">Email address</label>
-<input type="email" id="newsletter-email" placeholder="you@business.com" required>
-<button type="submit" class="btn btn-primary" data-original-label="Subscribe">Subscribe</button>
-</div>
+<div id="hubspot-newsletter-form" class="hubspot-form-wrap"></div>
 <p class="form-note">No spam. Unsubscribe anytime.</p>
-<p class="form-success">Thanks &mdash; check your inbox to confirm.</p>
-</form>
 </div>
 </div>
 </div>
@@ -328,5 +321,14 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script charset="utf-8" src="https://js-eu1.hsforms.net/forms/embed/v2.js"></script>
+<script>
+hbspt.forms.create({
+  region: "eu1",
+  portalId: "145931192",
+  formId: "1bc44a78-2c49-4770-9889-167985271cde",
+  target: "#hubspot-newsletter-form"
+});
+</script>
 </body>
 </html>
